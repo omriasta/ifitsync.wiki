@@ -22,5 +22,7 @@ And your crontab entry would look like this(also adds a log file in the same dir
 
  `7 * * * /home/Your_Username/ifitsync/cron.sh >> /home/Your_Username/ifitsync/ifitsync.log 2>&1`
 
+* I have limited the iFit API requests to just the last 5 items to improve performance. If you need to bulk upload the history to date, simply change the IFIT_HIST_URL as per the comment in get_ifitaccount.py (line 81)
+
 
 
