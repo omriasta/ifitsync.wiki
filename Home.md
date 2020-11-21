@@ -1,3 +1,4 @@
+# EFFECTIVE 11/21/2020 iFit just changed the entire data structure and the script is broken. It will probably need to be rewritten completely due to the way the data has changed.
 Welcome to the ifitsync wiki!
 A few issues that are coming up while writing this script:
 
